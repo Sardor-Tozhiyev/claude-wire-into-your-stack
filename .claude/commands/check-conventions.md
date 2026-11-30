@@ -20,4 +20,4 @@ Base to compare against: `$1` (if that is blank, use `main`).
    - **Docs**: `docs/api.md` documents every new or changed endpoint and its status codes.
 3. Report a table of the checks, then list each failure as `file:line — what is wrong — how to fix`. If nothing under those paths changed, say so and stop.
 
-End with a one-line verdict: `OK to merge` or `Needs changes (N issues)`.
+End with a one-line verdict, exactly one of: `Можна мерджити` (no failures) or `Потрібні правки (N зауважень)` (N = number of failures).
